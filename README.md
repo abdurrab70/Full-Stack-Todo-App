@@ -1,1 +1,1 @@
-##Full Stack Todo App Create with type script##
+##Full Stack Todo App Create with typescript
