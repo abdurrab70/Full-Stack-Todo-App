@@ -1,0 +1,9 @@
+allowBuilds:
+  "@prisma/engines": true
+  dotenv: true
+  esbuild: true
+  prisma: true
+
+permissions:
+  dotenv:
+    skills: false
