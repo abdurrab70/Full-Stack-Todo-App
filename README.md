@@ -43,6 +43,7 @@ Full-Stack Todo App is a task management application with a React and TypeScript
 - Node.js
 - Express.js
 - TypeScript
+- Bcryptjs
 - MongoDB
 - Mongoose
 
